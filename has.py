@@ -1,1 +1,0 @@
-print("Mohini Dixit")
